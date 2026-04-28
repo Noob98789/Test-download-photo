@@ -17,7 +17,7 @@ import sys
 import time
 
 # ── Test image URL (the same one from your curl test) ─────────────────────────
-TEST_IMAGE_URL = "https://apps-s3-prod.utkarshapp.com/admin_v1/bundle_management/course/67466712529_12529.jpeg"
+TEST_IMAGE_URL = "https://appx-content-v2.classx.co.in/paid_course3/2026-02-17-0.6981257547704879.jpeg"
 
 PROXY_BASE     = "https://unwebp.com/core/proxy.php?url="
 PROXY_URL      = PROXY_BASE + urllib.parse.quote(TEST_IMAGE_URL, safe="")
